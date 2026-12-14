@@ -28,7 +28,7 @@ export const Footer = () => {
           <SocialInsta />
           <SocialYoutube />
         </div>
-        <p className="mt-6">&copy; 2024 Arnav Sawant. All rights reserved</p>
+        <p className="mt-6">&copy; 2024 MrCyberNaut. All rights reserved</p>
       </div>
     </footer>
   );
